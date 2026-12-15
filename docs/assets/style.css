@@ -328,6 +328,4 @@ a.card:hover { transform: translateY(-3px); background: var(--glass-strong); }
 }
 .check-list { list-style: none; margin-left: 0 !important; }
 .check-list li::before { content: "✓"; color: var(--accent-strong); font-weight: 700; margin-right: 0.5rem; }
-/* Marca temporal para datos que faltan confirmar (se quita al publicar) */
-.pendiente { background: #FFE08A; color: #7a4b00; border-radius: 6px; padding: 0 0.3rem; }
 .plan .btn-primary, .plan .btn-secondary { padding: 0.8rem 1rem; white-space: nowrap; }
