@@ -301,3 +301,5 @@ a.card:hover { transform: translateY(-3px); background: var(--glass-strong); }
 /* Pasos del inicio en tarjetas */
 .steps-grid .step-num { margin-bottom: 0.9rem; }
 .steps-grid .card p { margin-bottom: 0; }
+.price-from { font-size: 0.8rem; font-weight: 600; color: var(--fg-light); margin-bottom: 0.2rem; }
+.fine-print { font-size: 0.8rem !important; color: var(--fg-light) !important; margin-top: 0.6rem; }
