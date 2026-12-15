@@ -1,18 +1,18 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 440" role="img" aria-label="Reloj de arena con un signo de dólar">
   <defs>
-    <linearGradient id="vidrio" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FFFFFF" stop-opacity=".55"/><stop offset=".5" stop-color="#E6F4F3" stop-opacity=".25"/><stop offset="1" stop-color="#FFFFFF" stop-opacity=".6"/></linearGradient>
-    <linearGradient id="arena" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7FD3C9"/><stop offset="1" stop-color="#1F8A82"/></linearGradient>
-    <linearGradient id="madera" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2B6F73"/><stop offset="1" stop-color="#174C50"/></linearGradient>
-    <linearGradient id="dolar" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2FAE9F"/><stop offset="1" stop-color="#0D6B63"/></linearGradient>
+    <linearGradient id="vidrio" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FFFFFF" stop-opacity=".55"/><stop offset=".5" stop-color="#E8EEFF" stop-opacity=".25"/><stop offset="1" stop-color="#FFFFFF" stop-opacity=".6"/></linearGradient>
+    <linearGradient id="arena" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFE58A"/><stop offset="1" stop-color="#F5B700"/></linearGradient>
+    <linearGradient id="madera" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2F5BEA"/><stop offset="1" stop-color="#1D3470"/></linearGradient>
+    <linearGradient id="dolar" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3A86FF"/><stop offset="1" stop-color="#2146C7"/></linearGradient>
   </defs>
-  <ellipse cx="150" cy="428" rx="120" ry="10" fill="#0E3B3E" opacity=".18"/>
+  <ellipse cx="150" cy="428" rx="120" ry="10" fill="#14213D" opacity=".18"/>
   <rect x="40" y="16" width="220" height="24" rx="12" fill="url(#madera)"/>
   <rect x="40" y="396" width="220" height="24" rx="12" fill="url(#madera)"/>
-  <path d="M68 40 C68 130 140 175 140 218 C140 261 68 306 68 396 L232 396 C232 306 160 261 160 218 C160 175 232 130 232 40 Z" fill="url(#vidrio)" stroke="#9FC9C6" stroke-width="3"/>
+  <path d="M68 40 C68 130 140 175 140 218 C140 261 68 306 68 396 L232 396 C232 306 160 261 160 218 C160 175 232 130 232 40 Z" fill="url(#vidrio)" stroke="#A9BCEB" stroke-width="3"/>
   <!-- arena abajo -->
   <path d="M78 392 C92 340 128 322 150 316 C172 322 208 340 222 392 Z" fill="url(#arena)"/>
   <!-- hilo de arena -->
-  <line x1="150" y1="210" x2="150" y2="318" stroke="#3FB5AE" stroke-width="3" stroke-dasharray="2 5" stroke-linecap="round"/>
+  <line x1="150" y1="210" x2="150" y2="318" stroke="#F5B700" stroke-width="3" stroke-dasharray="2 5" stroke-linecap="round"/>
   <!-- arena arriba (poca) -->
   <path d="M118 160 C132 178 146 190 150 206 C154 190 168 178 182 160 Z" fill="url(#arena)"/>
   <!-- dólar -->
