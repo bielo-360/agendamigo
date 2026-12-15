@@ -1,7 +1,7 @@
 /* Medición de visitas y clics a WhatsApp con Google Analytics 4.
    Para activarla, pega aquí el ID de tu propiedad GA4 (empieza con "G-").
    Mientras esté vacío, este archivo no hace nada. */
-var GA_ID = '';
+var GA_ID = 'G-1BTNP926QD';
 
 (function () {
   if (!GA_ID) return;
