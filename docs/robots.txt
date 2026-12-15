@@ -1,5 +1,4 @@
 User-agent: *
 Allow: /
-Disallow: /blog/_plantilla-articulo.html
 
 Sitemap: https://agendamigo.com/sitemap.xml
