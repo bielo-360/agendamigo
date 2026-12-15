@@ -298,3 +298,6 @@ a.card:hover { transform: translateY(-3px); background: var(--glass-strong); }
   .nav-brand { font-size: 1.05rem; }
   .nav-cta { font-size: 0.78rem; padding: 0.5rem 0.85rem; }
 }
+/* Pasos del inicio en tarjetas */
+.steps-grid .step-num { margin-bottom: 0.9rem; }
+.steps-grid .card p { margin-bottom: 0; }
