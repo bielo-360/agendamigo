@@ -23,6 +23,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Inter:wght@400;500&display=swap">
 <link rel="stylesheet" href="/assets/style.css">
+<script src="/assets/medicion.js" defer></script>
 </head>
 <body>
 <nav class="nav" aria-label="Principal">
@@ -31,6 +32,7 @@
     <li><a href="/salud/">Salud</a></li>
     <li><a href="/mecanicos/">Talleres</a></li>
     <li><a href="/salones/">Salones</a></li>
+    <li><a href="/precios/">Precios</a></li>
     <li><a href="/blog/">Blog</a></li>
   </ul>
   <a class="nav-cta" href="https://wa.me/593983384520?text=Hola,%20quiero%20hablar%20con%20un%20asesor%20de%20Agendamigo" target="_blank" rel="noopener">Comunícate con un asesor →</a>
@@ -56,7 +58,7 @@
     <li><strong>Si nos escribes por WhatsApp o desde este sitio para conocer el servicio:</strong> tu nombre, tu número de teléfono, el nombre y tipo de tu negocio, y lo que nos cuentas en la conversación.</li>
     <li><strong>Si contratas Agendamigo:</strong> los datos de tu negocio que hacen falta para configurar el asistente, cobrar y emitir comprobantes.</li>
     <li><strong>Si eres paciente o cliente de un negocio que usa nuestro asistente:</strong> tu nombre, tu número de WhatsApp, los datos de tus citas (fecha, hora, servicio y profesional) y los mensajes que intercambias con el asistente. En consultorios de salud puede incluirse información básica sobre el motivo de tu cita.</li>
-    <li><strong>Si solo visitas este sitio:</strong> no usamos cookies de seguimiento ni de publicidad. Las letras del sitio se cargan desde Google Fonts, por lo que tu navegador se conecta a ese servicio.</li>
+    <li><strong>Si solo visitas este sitio:</strong> usamos Google Analytics para contar visitas y saber qué páginas y botones se usan más (por ejemplo, cuántas personas tocan el botón de WhatsApp). Para eso Google guarda cookies de analítica en tu navegador. Los datos son estadísticos, no los usamos para publicidad ni para identificarte, y puedes bloquear o borrar esas cookies desde la configuración de tu navegador. Las letras del sitio se cargan desde Google Fonts, por lo que tu navegador también se conecta a ese servicio.</li>
   </ul>
   <p>No pedimos datos a sabiendas a menores de edad. Si un menor necesita una cita, debe agendarla su padre, madre o representante.</p>
 
@@ -78,6 +80,7 @@
   <p>Para que el servicio funcione nos apoyamos en proveedores tecnológicos que tratan los datos solo por nuestra cuenta y con medidas de seguridad:</p>
   <ul class="list">
     <li>Meta (WhatsApp Business), para enviar y recibir los mensajes.</li>
+    <li>Google (Google Analytics), para las estadísticas de visitas de este sitio.</li>
     <li>Servicios de alojamiento en la nube, bases de datos e inteligencia artificial, para guardar las citas y entender los mensajes.</li>
   </ul>
   <p>Algunos de estos proveedores están fuera del Ecuador (por ejemplo, en Estados Unidos). En esos casos elegimos proveedores que ofrecen garantías adecuadas de protección, como exige la ley.</p>
@@ -121,11 +124,11 @@
 <footer class="footer">
   <div class="footer-grid">
     <div>
-      <h4><img class="footer-logo" src="/assets/logo.svg" alt="Agendamigo" width="93" height="64"></h4>
+      <div><img class="footer-logo" src="/assets/logo.svg" alt="Agendamigo" width="93" height="64"></div>
       <p style="font-size:0.85rem">Asistentes de WhatsApp que agendan, confirman y recuerdan las citas de tus clientes. Hecho para negocios en Ecuador.</p>
     </div>
     <div>
-      <h4>Soluciones</h4>
+      <p class="footer-title">Soluciones</p>
       <ul>
         <li><a href="/salud/">Asistente para médicos y salud</a></li>
         <li><a href="/mecanicos/">Asistente para talleres</a></li>
@@ -133,8 +136,9 @@
       </ul>
     </div>
     <div>
-      <h4>Recursos</h4>
+      <p class="footer-title">Recursos</p>
       <ul>
+        <li><a href="/precios/">Precios</a></li>
         <li><a href="/blog/">Blog</a></li>
         <li><a href="/privacidad/">Política de privacidad</a></li>
         <li><a href="https://wa.me/593983384520?text=Hola,%20quiero%20hablar%20con%20un%20asesor%20de%20Agendamigo" target="_blank" rel="noopener">Habla con un asesor por WhatsApp</a></li>
