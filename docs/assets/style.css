@@ -304,3 +304,28 @@ a.card:hover { transform: translateY(-3px); background: var(--glass-strong); }
 /* Señales de confianza bajo los botones del inicio */
 .trust { list-style: none; display: flex; flex-wrap: wrap; justify-content: center; gap: 0.4rem 1.1rem; margin-top: 1.1rem; font-size: 0.85rem; color: var(--fg-muted); }
 .trust li::before { content: "✓"; color: var(--accent-strong); font-weight: 700; margin-right: 0.35rem; }
+
+/* Encabezados de las preguntas frecuentes (H3 dentro del desplegable) */
+.faq summary h3 { display: inline; font-size: 1rem; margin: 0; }
+/* Títulos del pie de página (antes eran H4) */
+.footer-title { font-family: var(--font-heading); color: var(--fg); font-size: 0.9rem; font-weight: 700; margin-bottom: 0.5rem; }
+
+/* Página de precios */
+.plans { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); margin: 1.5rem 0; align-items: stretch; }
+.plan {
+  position: relative; display: flex; flex-direction: column; gap: 0.6rem; border-radius: 22px; padding: 1.5rem 1.25rem;
+  background: rgba(255,255,255,0.55); border: 1px solid var(--glass-border);
+}
+.plan h3 { margin: 0; font-size: 1.15rem; }
+.plan .plan-for { font-size: 0.88rem; margin: 0; flex: 1; }
+.plan-price { display: flex; align-items: baseline; gap: 0.25rem; }
+.plan-price .price-amount { font-size: 2.3rem; }
+.plan .btn-primary, .plan .btn-secondary { justify-content: center; text-align: center; }
+.plan-destacado { background: var(--glass-strong); border: 2px solid var(--accent); box-shadow: 0 12px 30px rgba(47, 91, 234, 0.18); }
+.plan-badge {
+  position: absolute; top: -0.75rem; left: 1.25rem; background: var(--accent); color: #fff; font-family: var(--font-heading);
+  font-size: 0.72rem; font-weight: 700; padding: 0.25rem 0.7rem; border-radius: 999px;
+}
+.check-list { list-style: none; margin-left: 0 !important; }
+.check-list li::before { content: "✓"; color: var(--accent-strong); font-weight: 700; margin-right: 0.5rem; }
+.plan .btn-primary, .plan .btn-secondary { padding: 0.8rem 1rem; white-space: nowrap; }
