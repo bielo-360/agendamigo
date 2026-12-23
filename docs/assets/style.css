@@ -123,6 +123,9 @@ ul.list li, ol.list li { margin-bottom: 0.4rem; }
 /* Bloques */
 .highlight { border-left: 4px solid var(--accent); border-radius: 16px; padding: 1rem 1.25rem; margin: 1.5rem 0; box-shadow: none; background: var(--glass-strong); }
 .highlight p { margin: 0; font-size: 0.95rem; color: var(--fg); }
+.post-photo { margin: 1.75rem 0; }
+.post-photo img { width: 100%; border-radius: 16px; }
+.post-photo figcaption { margin-top: 0.6rem; font-size: 0.9rem; line-height: 1.55; color: var(--fg-muted); }
 .steps { margin: 1.5rem 0; display: flex; flex-direction: column; gap: 0.75rem; }
 .step {
   display: flex; gap: 1rem; align-items: flex-start; background: rgba(255,255,255,0.45);
