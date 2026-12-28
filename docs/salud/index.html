@@ -122,13 +122,13 @@
 }
 </script>
 </head>
-<body>
+<body class="tema-salud">
 <nav class="nav" aria-label="Principal">
   <a class="nav-brand" href="/"><img src="/assets/logo.svg" alt="Agendamigo" width="70" height="48"></a>
   <ul class="nav-links">
-    <li><a href="/salud/" aria-current="page">Salud</a></li>
-    <li><a href="/mecanicos/">Talleres</a></li>
-    <li><a href="/salones/">Salones</a></li>
+    <li><a class="nicho-salud" href="/salud/" aria-current="page">Salud</a></li>
+    <li><a class="nicho-talleres" href="/mecanicos/">Talleres</a></li>
+    <li><a class="nicho-salones" href="/salones/">Salones</a></li>
     <li><a href="/precios/">Precios</a></li>
     <li><a href="/blog/">Blog</a></li>
   </ul>
@@ -140,17 +140,27 @@
      El resto de funciones se revela al cliente cuando contrata. No inventar cifras: no hay casos propios todavía. -->
 <main class="article-wrap">
   <p class="breadcrumb"><a href="/">Inicio</a> › Salud</p>
-  <span class="eyebrow">Para médicos, clínicas y servicios de salud</span>
+  <header class="nicho-hero">
+    <div>
+      <span class="eyebrow">Para médicos, clínicas y servicios de salud</span>
 
   <h1>Chatbot de WhatsApp para médicos y servicios de salud en Ecuador: agenda citas sin llamadas</h1>
 
-  <div class="article-meta"><span>Agendamigo</span><span>·</span><span>Para consultorios, clínicas y centros de salud en Ecuador</span></div>
+  <div class="article-meta"><span>Para consultorios, clínicas y centros de salud en Ecuador</span></div>
+    </div>
+    <img src="/assets/ilustracion-salud.svg" alt="" width="480" height="400">
+  </header>
+
 
   <p class="intro">Cada día, tu consultorio pierde pacientes que intentaron agendar y no encontraron respuesta, y muchas citas confirmadas terminan en ausencia. El asistente de Agendamigo agenda las citas, las confirma y recuerda al paciente por WhatsApp, de forma automática y sin que nadie en tu equipo tenga que responder cada mensaje.</p>
 
   <p><a class="btn-primary" href="https://wa.me/593983384520?text=Hola,%20quiero%20hablar%20con%20un%20asesor%20de%20Agendamigo" target="_blank" rel="noopener">Comunícate con un asesor →</a></p>
 
   <h2>¿Qué hace un chatbot de WhatsApp para médicos y servicios de salud?</h2>
+  <figure class="post-photo right">
+    <img src="doctora-conversa-con-paciente.webp" alt="Doctora conversa con una paciente sonriente en el consultorio" width="900" height="646" loading="lazy">
+    <figcaption>Tu atención, en el paciente que tienes delante.</figcaption>
+  </figure>
   <p>Es un asistente automático que conversa con tus pacientes en el mismo canal que ya usan todos los días. Sin descargar apps, sin formularios web, sin esperar que alguien levante el teléfono. Para un consultorio o una clínica:</p>
   <ul class="list">
     <li><strong>Responde al instante</strong>, también fuera de tu horario.</li>
@@ -161,18 +171,18 @@
 
   <h2>¿Cómo automatizar las citas de tu consultorio?</h2>
   <p>El paciente escribe como siempre y el asistente se encarga del resto, sin llamadas ni mensajes manuales.</p>
-  <div class="steps">
-    <div class="step"><div class="step-num">1</div><div class="step-text">El paciente escribe a tu WhatsApp.</div></div>
-    <div class="step"><div class="step-num">2</div><div class="step-text">El asistente pregunta qué necesita y muestra la disponibilidad.</div></div>
-    <div class="step"><div class="step-num">3</div><div class="step-text">Cita confirmada: tú recibes la notificación.</div></div>
-    <div class="step"><div class="step-num">4</div><div class="step-text">El paciente recibe un recordatorio antes de la cita.</div></div>
+  <div class="infografia">
+    <div class="step"><svg class="info-icono" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg><div class="step-num">1</div><div class="step-text">El paciente escribe a tu WhatsApp.</div></div>
+    <div class="step"><svg class="info-icono" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="6" width="16" height="14" rx="2"/><path d="M4 10h16M8 3v4M16 3v4"/></svg><div class="step-num">2</div><div class="step-text">El asistente pregunta qué necesita y muestra la disponibilidad.</div></div>
+    <div class="step"><svg class="info-icono" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.500l5 5L20 6.500"/></svg><div class="step-num">3</div><div class="step-text">Cita confirmada: tú recibes la notificación.</div></div>
+    <div class="step"><svg class="info-icono" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 16v-5a6 6 0 0 1 12 0v5l2 2H4zM10 21h4"/></svg><div class="step-num">4</div><div class="step-text">El paciente recibe un recordatorio antes de la cita.</div></div>
   </div>
 
   <section class="promo promo-light" aria-label="El tiempo es dinero">
     <img class="promo-art" src="/assets/reloj-arena.svg" alt="" width="300" height="440" loading="lazy">
     <div>
       <p class="kicker">Cada consulta perdida es tiempo que no se recupera</p>
-      <p class="h2" style="font-family:var(--font-heading);font-weight:800;font-size:clamp(2rem,5vw,3rem);line-height:1;letter-spacing:-0.03em;color:#2146C7;text-transform:uppercase;margin-bottom:1rem">El tiempo es dinero</p>
+      <p class="h2" style="font-family:var(--font-heading);font-weight:800;font-size:clamp(2rem,5vw,3rem);line-height:1;letter-spacing:-0.03em;color:var(--accent-strong);text-transform:uppercase;margin-bottom:1rem">El tiempo es dinero</p>
       <p class="math" style="margin:0">Un horario vacío en tu consulta no se recupera. Con recordatorios automáticos, más pacientes llegan a su cita y tu tiempo se convierte en ingresos.</p>
     </div>
   </section>
@@ -218,8 +228,8 @@
 
   <h2>Otras soluciones de Agendamigo</h2>
   <div class="grid">
-    <a class="card" href="/mecanicos/"><div class="icon" aria-hidden="true">🔧</div><h3>Asistente para talleres mecánicos</h3><p>Turnos de servicio, confirmación y recordatorios.</p><span class="more">Ver solución →</span></a>
-    <a class="card" href="/salones/"><div class="icon" aria-hidden="true">💇</div><h3>Asistente para salones y spa</h3><p>Reservas, confirmación y recordatorios.</p><span class="more">Ver solución →</span></a>
+    <a class="card nicho-talleres" href="/mecanicos/"><div class="icon" aria-hidden="true">🔧</div><h3>Asistente para talleres mecánicos</h3><p>Turnos de servicio, confirmación y recordatorios.</p><span class="more">Ver solución →</span></a>
+    <a class="card nicho-salones" href="/salones/"><div class="icon" aria-hidden="true">💇</div><h3>Asistente para salones y spa</h3><p>Reservas, confirmación y recordatorios.</p><span class="more">Ver solución →</span></a>
   </div>
   <p style="margin-top:1.5rem">¿Tu negocio es otro? Nos adaptamos a tu solicitud y necesidad: <a href="https://wa.me/593983384520?text=Hola,%20quiero%20hablar%20con%20un%20asesor%20de%20Agendamigo" target="_blank" rel="noopener">cuéntanos qué necesitas</a>. También puedes visitar el <a href="/blog/">blog de Agendamigo</a> con guías para automatizar la agenda de tu negocio.</p>
 </main>

@@ -122,13 +122,13 @@
 }
 </script>
 </head>
-<body>
+<body class="tema-salones">
 <nav class="nav" aria-label="Principal">
   <a class="nav-brand" href="/"><img src="/assets/logo.svg" alt="Agendamigo" width="70" height="48"></a>
   <ul class="nav-links">
-    <li><a href="/salud/">Salud</a></li>
-    <li><a href="/mecanicos/">Talleres</a></li>
-    <li><a href="/salones/" aria-current="page">Salones</a></li>
+    <li><a class="nicho-salud" href="/salud/">Salud</a></li>
+    <li><a class="nicho-talleres" href="/mecanicos/">Talleres</a></li>
+    <li><a class="nicho-salones" href="/salones/" aria-current="page">Salones</a></li>
     <li><a href="/precios/">Precios</a></li>
     <li><a href="/blog/">Blog</a></li>
   </ul>
@@ -140,17 +140,27 @@
      El resto de funciones se revela al cliente cuando contrata. No inventar cifras: no hay casos propios todavía. -->
 <main class="article-wrap">
   <p class="breadcrumb"><a href="/">Inicio</a> › Salones de belleza</p>
-  <span class="eyebrow">Automatización para salones y spa</span>
+  <header class="nicho-hero">
+    <div>
+      <span class="eyebrow">Automatización para salones y spa</span>
 
   <h1>Agenda automática por WhatsApp para salones de belleza en Ecuador</h1>
 
-  <div class="article-meta"><span>Agendamigo</span><span>·</span><span>Para salones, barberías y spa en Ecuador</span></div>
+  <div class="article-meta"><span>Para salones, barberías y spa en Ecuador</span></div>
+    </div>
+    <img src="/assets/ilustracion-salones.svg" alt="" width="480" height="400">
+  </header>
+
 
   <p class="intro">Tus clientas escriben para reservar a cualquier hora: de noche, en domingo o justo cuando estás con el tinte en las manos. Si no respondes rápido, reservan en otro lado. El asistente de Agendamigo para salones contesta al instante, agenda las reservas y las recuerda para que nadie se olvide de su cita.</p>
 
   <p><a class="btn-primary" href="https://wa.me/593983384520?text=Hola,%20quiero%20hablar%20con%20un%20asesor%20de%20Agendamigo" target="_blank" rel="noopener">Comunícate con un asesor →</a></p>
 
   <h2>¿Qué hace el asistente de WhatsApp en un salón de belleza?</h2>
+  <figure class="post-photo right">
+    <img src="estilista-atiende-clienta.webp" alt="Estilista atiende a una clienta sentada en el sillón del salón" width="750" height="900" loading="lazy">
+    <figcaption>Tu clienta en la silla, tus reservas en orden.</figcaption>
+  </figure>
   <p>Se encarga de lo que más tiempo te quita:</p>
   <ul class="list">
     <li><strong>Responde al instante</strong>, de día y de noche.</li>
@@ -161,18 +171,18 @@
 
   <h2>Reservas por WhatsApp para salones y spa, paso a paso</h2>
   <p>La clienta escribe como siempre y el asistente hace el resto, sin que tengas que soltar lo que estás haciendo.</p>
-  <div class="steps">
-    <div class="step"><div class="step-num">1</div><div class="step-text">La clienta escribe "quiero cita para manicure el sábado".</div></div>
-    <div class="step"><div class="step-num">2</div><div class="step-text">El asistente muestra los horarios libres.</div></div>
-    <div class="step"><div class="step-num">3</div><div class="step-text">La reserva queda confirmada y tú recibes el aviso.</div></div>
-    <div class="step"><div class="step-num">4</div><div class="step-text">Antes de la cita, la clienta recibe el recordatorio. Si cancela, el espacio queda libre.</div></div>
+  <div class="infografia">
+    <div class="step"><svg class="info-icono" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg><div class="step-num">1</div><div class="step-text">La clienta escribe "quiero cita para manicure el sábado".</div></div>
+    <div class="step"><svg class="info-icono" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="6" width="16" height="14" rx="2"/><path d="M4 10h16M8 3v4M16 3v4"/></svg><div class="step-num">2</div><div class="step-text">El asistente muestra los horarios libres.</div></div>
+    <div class="step"><svg class="info-icono" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.500l5 5L20 6.500"/></svg><div class="step-num">3</div><div class="step-text">La reserva queda confirmada y tú recibes el aviso.</div></div>
+    <div class="step"><svg class="info-icono" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 16v-5a6 6 0 0 1 12 0v5l2 2H4zM10 21h4"/></svg><div class="step-num">4</div><div class="step-text">Antes de la cita, la clienta recibe el recordatorio. Si cancela, el espacio queda libre.</div></div>
   </div>
 
   <section class="promo promo-light" aria-label="El tiempo es dinero">
     <img class="promo-art" src="/assets/reloj-arena.svg" alt="" width="300" height="440" loading="lazy">
     <div>
       <p class="kicker">Cada espacio vacío es dinero que no entra</p>
-      <p class="h2" style="font-family:var(--font-heading);font-weight:800;font-size:clamp(2rem,5vw,3rem);line-height:1;letter-spacing:-0.03em;color:#2146C7;text-transform:uppercase;margin-bottom:1rem">El tiempo es dinero</p>
+      <p class="h2" style="font-family:var(--font-heading);font-weight:800;font-size:clamp(2rem,5vw,3rem);line-height:1;letter-spacing:-0.03em;color:var(--accent-strong);text-transform:uppercase;margin-bottom:1rem">El tiempo es dinero</p>
       <p class="math" style="margin:0">Un espacio vacío en tu agenda no se recupera. Con recordatorios automáticos, más clientas llegan a su cita y tu tiempo se convierte en ingresos.</p>
     </div>
   </section>
@@ -218,8 +228,8 @@
 
   <h2>Otras soluciones de Agendamigo</h2>
   <div class="grid">
-    <a class="card" href="/salud/"><div class="icon" aria-hidden="true">🩺</div><h3>Asistente para médicos y salud</h3><p>Agenda consultas, confirma y recuerda la cita.</p><span class="more">Ver solución →</span></a>
-    <a class="card" href="/mecanicos/"><div class="icon" aria-hidden="true">🔧</div><h3>Asistente para talleres mecánicos</h3><p>Turnos de servicio, confirmación y recordatorios.</p><span class="more">Ver solución →</span></a>
+    <a class="card nicho-salud" href="/salud/"><div class="icon" aria-hidden="true">🩺</div><h3>Asistente para médicos y salud</h3><p>Agenda consultas, confirma y recuerda la cita.</p><span class="more">Ver solución →</span></a>
+    <a class="card nicho-talleres" href="/mecanicos/"><div class="icon" aria-hidden="true">🔧</div><h3>Asistente para talleres mecánicos</h3><p>Turnos de servicio, confirmación y recordatorios.</p><span class="more">Ver solución →</span></a>
   </div>
   <p style="margin-top:1.5rem">¿Tu negocio es otro? Nos adaptamos a tu solicitud y necesidad: <a href="https://wa.me/593983384520?text=Hola,%20quiero%20hablar%20con%20un%20asesor%20de%20Agendamigo" target="_blank" rel="noopener">cuéntanos qué necesitas</a>. También puedes visitar el <a href="/blog/">blog de Agendamigo</a> con guías para automatizar la agenda de tu negocio.</p>
 </main>

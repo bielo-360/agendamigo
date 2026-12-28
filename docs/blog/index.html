@@ -63,9 +63,9 @@
 <nav class="nav" aria-label="Principal">
   <a class="nav-brand" href="/"><img src="/assets/logo.svg" alt="Agendamigo" width="70" height="48"></a>
   <ul class="nav-links">
-    <li><a href="/salud/">Salud</a></li>
-    <li><a href="/mecanicos/">Talleres</a></li>
-    <li><a href="/salones/">Salones</a></li>
+    <li><a class="nicho-salud" href="/salud/">Salud</a></li>
+    <li><a class="nicho-talleres" href="/mecanicos/">Talleres</a></li>
+    <li><a class="nicho-salones" href="/salones/">Salones</a></li>
     <li><a href="/precios/">Precios</a></li>
     <li><a href="/blog/" aria-current="page">Blog</a></li>
   </ul>
@@ -81,7 +81,8 @@
 
   <div class="grid">
 <!-- ARTICULOS:INICIO -->
-<!-- Cada artículo nuevo va ARRIBA (el más reciente primero), con este formato:
+<!-- Cada artículo nuevo va ARRIBA (el más reciente primero), con este formato.
+    Color por negocio: agregar nicho-salud, nicho-talleres o nicho-salones a la clase de la tarjeta (las guías generales, sin clase):
     <a class="card post-card" href="/blog/SLUG/">
       <div class="date">DD de mes de AAAA · Categoría</div>
       <h3>Título del artículo</h3>
@@ -89,11 +90,11 @@
       <span class="more">Leer artículo →</span>
     </a>
 -->
-    <a class="card post-card" href="/blog/citas-dentista-quito-whatsapp/">
+    <a class="card post-card nicho-salud" href="/blog/citas-dentista-quito-whatsapp/">
       <div class="date">21 de diciembre de 2026 · Consultorios y clínicas</div>
       <h3>Citas por WhatsApp para consultorios dentales en Quito: cómo automatizarlas</h3>
     </a>
-    <a class="card post-card" href="/blog/por-que-pacientes-olvidan-citas/">
+    <a class="card post-card nicho-salud" href="/blog/por-que-pacientes-olvidan-citas/">
       <div class="date">13 de diciembre de 2026 · Consultorios y clínicas</div>
       <h3>Por qué los pacientes olvidan sus citas y cómo evitarlo</h3>
       <p>Las 5 razones por las que los pacientes faltan y cómo reducir las ausencias en tu consultorio.</p>
@@ -111,9 +112,9 @@
   <section class="section">
     <div class="section-head"><h2>Soluciones por tipo de negocio</h2></div>
     <div class="grid">
-      <a class="card" href="/salud/"><div class="icon" aria-hidden="true">🩺</div><h3>Asistente de WhatsApp para médicos y salud</h3><span class="more">Ver solución →</span></a>
-      <a class="card" href="/mecanicos/"><div class="icon" aria-hidden="true">🔧</div><h3>Asistente de WhatsApp para talleres mecánicos</h3><span class="more">Ver solución →</span></a>
-      <a class="card" href="/salones/"><div class="icon" aria-hidden="true">💇</div><h3>Asistente de WhatsApp para salones de belleza</h3><span class="more">Ver solución →</span></a>
+      <a class="card nicho-salud" href="/salud/"><div class="icon" aria-hidden="true">🩺</div><h3>Asistente de WhatsApp para médicos y salud</h3><span class="more">Ver solución →</span></a>
+      <a class="card nicho-talleres" href="/mecanicos/"><div class="icon" aria-hidden="true">🔧</div><h3>Asistente de WhatsApp para talleres mecánicos</h3><span class="more">Ver solución →</span></a>
+      <a class="card nicho-salones" href="/salones/"><div class="icon" aria-hidden="true">💇</div><h3>Asistente de WhatsApp para salones de belleza</h3><span class="more">Ver solución →</span></a>
     </div>
   </section>
 </main>
