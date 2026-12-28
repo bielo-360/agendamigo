@@ -17,18 +17,18 @@
 }
 
 /* Color por tipo de negocio. tema-* va en <body> (página completa) y nicho-* en una tarjeta o enlace.
-   Azul = salud y páginas generales, naranja = talleres, magenta = salones. */
+   Azul = salud y páginas generales, naranja = talleres, violeta = salones. */
 :root, .tema-salud, .nicho-salud {
   --accent-rgb: 47, 91, 234; --accent: #2F5BEA; --accent-strong: #2146C7; --accent-hover: #1A39A8;
-  --accent-deep: #1D3470; --accent-light: rgba(47, 91, 234, 0.14); --tag-fg: #2146C7; --fondo: #3B5A9A;
+  --accent-deep: #1D3470; --accent-soft: #DCE5FD; --accent-light: rgba(47, 91, 234, 0.14); --tag-fg: #2146C7; --fondo: #3B5A9A;
 }
 .tema-talleres, .nicho-talleres {
-  --accent-rgb: 207, 67, 7; --accent: #CF4307; --accent-strong: #AF3606; --accent-hover: #942C04;
-  --accent-deep: #9A3004; --accent-light: rgba(207, 67, 7, 0.13); --tag-fg: #AF3606; --fondo: #C25A22;
+  --accent-rgb: 194, 86, 42; --accent: #C2562A; --accent-strong: #9C411C; --accent-hover: #87370F;
+  --accent-soft: #F6DCCF; --accent-light: rgba(194, 86, 42, 0.13); --tag-fg: #9C411C; --fondo: #C08A6C;
 }
 .tema-salones, .nicho-salones {
-  --accent-rgb: 200, 21, 127; --accent: #C8157F; --accent-strong: #A00F64; --accent-hover: #870B53;
-  --accent-deep: #6B0A44; --accent-light: rgba(200, 21, 127, 0.12); --tag-fg: #A00F64; --fondo: #B03A80;
+  --accent-rgb: 138, 75, 163; --accent: #8A4BA3; --accent-strong: #6E3885; --accent-hover: #5C2D70;
+  --accent-soft: #EBDDF1; --accent-light: rgba(138, 75, 163, 0.12); --tag-fg: #6E3885; --fondo: #9A7BA8;
 }
 
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
@@ -361,10 +361,10 @@ a.card:hover { transform: translateY(-3px); background: var(--glass-strong); }
 
 /* Fondo teñido con el color del negocio: conserva la luz de la foto y cambia el tono */
 .tema-talleres::before, .tema-salones::before { background-blend-mode: luminosity; }
-.tema-talleres::after { background: linear-gradient(180deg, rgba(255, 226, 208, 0.35) 0%, rgba(194, 90, 34, 0.15) 50%, rgba(61, 28, 14, 0.4) 100%); }
-.tema-salones::after { background: linear-gradient(180deg, rgba(252, 214, 234, 0.35) 0%, rgba(176, 58, 128, 0.15) 50%, rgba(56, 12, 40, 0.4) 100%); }
+.tema-talleres::after { background: linear-gradient(180deg, rgba(255, 246, 240, 0.55) 0%, rgba(255, 240, 230, 0.4) 50%, rgba(92, 58, 42, 0.3) 100%); }
+.tema-salones::after { background: linear-gradient(180deg, rgba(250, 245, 252, 0.55) 0%, rgba(243, 234, 247, 0.4) 50%, rgba(70, 48, 82, 0.3) 100%); }
 .tema-talleres .promo-light { background: linear-gradient(160deg, rgba(255, 246, 214, 0.94), rgba(255, 226, 210, 0.94)); }
-.tema-salones .promo-light { background: linear-gradient(160deg, rgba(255, 246, 214, 0.94), rgba(252, 222, 238, 0.94)); }
+.tema-salones .promo-light { background: linear-gradient(160deg, rgba(255, 246, 214, 0.94), rgba(238, 224, 245, 0.94)); }
 
 .tema-talleres, .tema-salones { --glass: rgba(255, 255, 255, 0.68); }
 
@@ -373,15 +373,19 @@ a.card:hover { transform: translateY(-3px); background: var(--glass-strong); }
 .card[class*="nicho-"] .icon { background: var(--accent-light); border-color: rgba(var(--accent-rgb), 0.3); }
 .post-card[class*="nicho-"] .date { color: var(--accent-strong); font-weight: 600; }
 
-/* Portada de cada negocio: color pleno e ilustración */
+/* Portada y cierre de cada negocio: fondo claro, texto azul noche y el color solo en los acentos */
 .nicho-hero {
   display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 1.5rem; align-items: center; margin-bottom: 2rem;
-  padding: clamp(1.5rem, 4vw, 2.25rem); border-radius: var(--radius); color: #fff;
-  background: linear-gradient(140deg, var(--accent), var(--accent-deep));
+  padding: clamp(1.5rem, 4vw, 2.25rem); border-radius: var(--radius);
+  background: linear-gradient(140deg, #fff, var(--accent-soft)); border: 1px solid var(--glass-border);
 }
 .nicho-hero h1 { font-size: clamp(1.6rem, 3.6vw, 2.15rem); margin-bottom: 1rem; }
-.nicho-hero .article-meta { color: rgba(255, 255, 255, 0.92); margin-bottom: 0; }
-.nicho-hero .eyebrow { background: #fff; }
+.nicho-hero .article-meta { color: var(--fg-muted); margin-bottom: 0; }
+.nicho-hero .eyebrow { background: var(--accent-light); }
+[class^="tema-"] .cta-section { background: linear-gradient(140deg, #fff, var(--accent-soft)); border-color: var(--glass-border); }
+[class^="tema-"] .cta-section h2 { color: var(--fg); }
+[class^="tema-"] .cta-section p { color: var(--fg-muted); }
+[class^="tema-"] .cta-btn { background: var(--accent); color: #fff; }
 @media (max-width: 720px) {
   .nicho-hero { grid-template-columns: minmax(0, 1fr); }
   .nicho-hero > img { width: min(100%, 300px); margin: 0 auto; }
