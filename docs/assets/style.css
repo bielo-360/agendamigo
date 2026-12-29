@@ -417,3 +417,50 @@ a.card:hover { transform: translateY(-3px); background: var(--glass-strong); }
     top: 68px; left: 32px; width: 0; height: calc(100% - 68px + 1.5rem); border-top: 0; border-left: 3px dashed rgba(var(--accent-rgb), 0.5);
   }
 }
+
+/* Portada con videos */
+.hero-video { max-width: 1080px; display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.75fr); gap: clamp(1.5rem, 4vw, 3.5rem); align-items: center; text-align: left; padding-block: clamp(1.75rem, 4vw, 3rem); }
+.hero-video h1 { font-size: clamp(1.9rem, 4.4vw, 2.75rem); }
+.hero-video .intro { margin: 0; }
+.telefono { position: relative; width: min(100%, 300px); margin: 0 auto; border: 9px solid var(--fg); border-radius: 42px; background: var(--fg); box-shadow: 0 24px 60px rgba(20, 33, 80, 0.35); }
+.telefono video { display: block; width: 100%; height: auto; border-radius: 33px; }
+.hero-pasos-titulo { font-size: 1rem; margin: 2rem 0 0.75rem; }
+.hero-pasos { list-style: none; display: grid; gap: 0.4rem; }
+.hero-pasos li { display: grid; grid-template-columns: auto 1fr; column-gap: 0.85rem; align-items: center; padding: 0.6rem 0.9rem; border-radius: 16px; line-height: 1.35; transition: background 0.3s; }
+.hero-pasos .step-num { grid-row: span 2; }
+.hero-pasos strong { font-family: var(--font-heading); }
+.hero-pasos li > span:last-child { font-size: 0.88rem; color: var(--fg-muted); }
+.hero-pasos li.activo { background: rgba(255, 255, 255, 0.85); }
+.video-pausa { position: absolute; z-index: 2; width: 44px; height: 44px; border: 0; border-radius: 50%; background: rgba(20, 33, 61, 0.6); color: #fff; font-size: 0.75rem; line-height: 1; cursor: pointer; }
+.video-pausa:hover { background: rgba(20, 33, 61, 0.85); }
+.telefono .video-pausa { right: -26px; top: 45%; background: var(--fg); }
+.clips { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.25rem; }
+.clip-caja { position: relative; display: grid; }
+.clip-caja .video-pausa { top: 12px; right: 12px; }
+.clip { display: block; overflow: hidden; border-radius: 22px; background: #fff; border-bottom: 5px solid var(--accent); box-shadow: var(--shadow); color: inherit; text-decoration: none; transition: transform 0.2s; }
+.clip:hover { transform: translateY(-3px); }
+.clip-video { position: relative; aspect-ratio: 4 / 5; background: var(--accent-soft); overflow: hidden; }
+.clip-video video { display: block; width: 100%; height: 100%; object-fit: cover; }
+.clip h3 { margin: 1rem 1.2rem 0.2rem; }
+.clip .more { display: block; margin: 0 1.2rem 1.1rem; font-family: var(--font-heading); font-weight: 700; font-size: 0.9rem; color: var(--accent-strong); }
+.clip-chat { position: absolute; inset: auto 12px 14px; display: flex; flex-direction: column; gap: 0.45rem; }
+.clip-chat .msg { max-width: 88%; padding: 0.55rem 0.85rem; border-radius: 14px; font-size: 0.92rem; line-height: 1.35; color: var(--fg); box-shadow: 0 4px 14px rgba(20, 33, 61, 0.25); animation: globo 8s infinite both; }
+.clip-chat .in { align-self: flex-start; background: #fff; border-bottom-left-radius: 4px; }
+.clip-chat .out { align-self: flex-end; background: #D9FDD3; border-bottom-right-radius: 4px; animation-name: globo-2; }
+@keyframes globo { 0%, 6% { opacity: 0; transform: translateY(10px); } 11%, 94% { opacity: 1; transform: none; } 100% { opacity: 0; } }
+@keyframes globo-2 { 0%, 25% { opacity: 0; transform: translateY(10px); } 30%, 94% { opacity: 1; transform: none; } 100% { opacity: 0; } }
+.parado .clip-chat .msg { animation: none; }
+.otro-negocio { width: fit-content; max-width: 100%; margin: 1.5rem auto 0; padding: 0.8rem 1.4rem; border-radius: 22px; background: var(--glass-strong); color: var(--fg); text-align: center; }
+.otro-negocio a { font-weight: 700; }
+@media (max-width: 760px) {
+  .hero-video { grid-template-columns: minmax(0, 1fr); text-align: center; }
+  .hero-video .btn-row { justify-content: center; }
+  .hero-texto { display: contents; }
+  .hero-video { gap: 0; justify-items: center; }
+  .hero-video .telefono { order: 1; margin-top: 2rem; }
+  .hero-pasos-titulo { order: 2; }
+  .hero-pasos { order: 3; width: 100%; text-align: left; }
+  .telefono { width: min(78%, 270px); }
+  .clips { grid-template-columns: minmax(0, 1fr); max-width: 400px; margin: 0 auto; }
+}
+@media (prefers-reduced-motion: reduce) { .clip-chat .msg { animation: none; } }
