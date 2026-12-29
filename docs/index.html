@@ -25,6 +25,7 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Inter:wght@400;500&display=swap">
 <link rel="stylesheet" href="/assets/style.css">
 <script src="/assets/medicion.js" defer></script>
+<script src="/assets/videos.js" defer></script>
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -103,62 +104,72 @@
 
 <main class="wrap">
 
-  <section class="hero">
-    <span class="eyebrow">Automatización por WhatsApp · Ecuador</span>
-    <h1>Tu negocio agenda solo por WhatsApp, incluso mientras atiendes</h1>
-    <p class="intro">Un asistente en el WhatsApp de tu negocio que responde al instante, agenda citas y recuerda a tus clientes que vengan. Tú atiendes, Agendamigo llena tu agenda.</p>
-    <div class="btn-row" style="justify-content:center">
-      <a class="btn-primary" href="https://wa.me/593983384520?text=Hola,%20quiero%20hablar%20con%20un%20asesor%20de%20Agendamigo" target="_blank" rel="noopener">Comunícate con un asesor</a>
-      <a class="btn-secondary" href="#soluciones">Ver soluciones por negocio</a>
+  <section class="hero hero-video">
+    <div class="hero-texto">
+      <span class="eyebrow">Automatización por WhatsApp · Ecuador</span>
+      <h1>Tu negocio agenda solo por WhatsApp, incluso mientras atiendes</h1>
+      <p class="intro">Tú atiendes, Agendamigo llena tu agenda.</p>
+      <div class="btn-row">
+        <a class="btn-primary" href="https://wa.me/593983384520?text=Hola,%20quiero%20hablar%20con%20un%20asesor%20de%20Agendamigo" target="_blank" rel="noopener">Comunícate con un asesor</a>
+        <a class="btn-secondary" href="#soluciones">Ver por negocio</a>
+      </div>
+      <h2 class="hero-pasos-titulo">Cómo agendar citas por WhatsApp con Agendamigo</h2>
+      <ol class="hero-pasos">
+        <li data-desde="0"><span class="step-num">1</span><strong>Responde al instante</strong><span>De día y de noche</span></li>
+        <li data-desde="14.3"><span class="step-num">2</span><strong>Agenda la cita</strong><span>Te avisa con nombre, hora y motivo</span></li>
+        <li data-desde="22.5"><span class="step-num">3</span><strong>Recuerda la cita</strong><span>Dos horas antes, para que no falten</span></li>
+      </ol>
     </div>
-    <ul class="trust">
-      <li>Sin contratos</li><li>Lo configuramos por ti</li><li>Listo en menos de una semana</li>
-    </ul>
-    <div class="hero-chat" aria-hidden="true">
-      <div class="msg in">Hola, ¿tienen turno para mañana?</div>
-      <div class="msg out">¡Hola! Mañana tengo libre a las 10:00, 11:30 y 16:00. ¿Cuál prefieres?</div>
-      <div class="msg in">11:30 por favor</div>
-      <div class="msg out">Listo, tu cita quedó para mañana a las 11:30. Te escribo un recordatorio antes 🙌</div>
+    <div class="telefono">
+      <video data-auto muted loop playsinline preload="none" width="720" height="1480" poster="/assets/video/chat-agenda.webp" aria-label="Ejemplo de chat: una paciente pide una limpieza dental por WhatsApp a las once de la noche, el asistente le pregunta su nombre, le ofrece tres horarios, confirma la cita y el mismo día, dos horas antes, le envía el recordatorio.">
+        <source src="/assets/video/chat-agenda.mp4" type="video/mp4">
+      </video>
     </div>
   </section>
 
   <section class="section" id="soluciones">
     <div class="section-head">
       <h2>Un asistente de WhatsApp para cada tipo de negocio</h2>
-      <p>Cada asistente se configura con tus servicios, horarios y forma de hablar con tus clientes. Si tu negocio no está en la lista, también lo adaptamos.</p>
     </div>
-    <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(230px,1fr))">
-      <a class="card nicho-salud" href="/salud/">
-        <div class="icon" aria-hidden="true">🩺</div>
+    <div class="clips">
+      <a class="clip nicho-salud" href="/salud/">
+        <div class="clip-video">
+          <video data-auto muted loop playsinline preload="none" width="640" height="800" poster="/assets/video/salud.webp" aria-label="Una dentista conversa con su paciente">
+            <source src="/assets/video/salud.mp4" type="video/mp4">
+          </video>
+          <div class="clip-chat" aria-hidden="true"><span class="msg in">Hola, ¿tendrán cita para el jueves?</span><span class="msg out">¡Hola! Claro que sí. Tengo libre a las 10:00 o a las 15:00. ¿Cuál le acomoda?</span></div>
+        </div>
         <h3>Médicos y servicios de salud</h3>
-        <p>Agenda consultas y controles, confirma la cita y recuerda al paciente para que no falte.</p>
         <span class="more">Asistente para salud →</span>
       </a>
-      <a class="card nicho-talleres" href="/mecanicos/">
-        <div class="icon" aria-hidden="true">🔧</div>
+      <a class="clip nicho-talleres" href="/mecanicos/">
+        <div class="clip-video">
+          <video data-auto muted loop playsinline preload="none" width="640" height="800" poster="/assets/video/taller.webp" aria-label="Un mecánico trabaja en el motor de un auto">
+            <source src="/assets/video/taller.mp4" type="video/mp4">
+          </video>
+          <div class="clip-chat" aria-hidden="true"><span class="msg in">Mi carro suena raro al frenar 😕</span><span class="msg out">Con gusto se lo revisamos. ¿Le queda bien mañana a las 9:00?</span></div>
+        </div>
         <h3>Talleres mecánicos</h3>
-        <p>Recibe turnos de servicio, confirma la cita y recuerda al cliente para que no falte.</p>
         <span class="more">Asistente para talleres →</span>
       </a>
-      <a class="card nicho-salones" href="/salones/">
-        <div class="icon" aria-hidden="true">💇</div>
+      <a class="clip nicho-salones" href="/salones/">
+        <div class="clip-video">
+          <video data-auto muted loop playsinline preload="none" width="640" height="800" poster="/assets/video/salon.webp" aria-label="Una estilista peina a su clienta">
+            <source src="/assets/video/salon.mp4" type="video/mp4">
+          </video>
+          <div class="clip-chat" aria-hidden="true"><span class="msg in">¿Me pueden hacer un corte el sábado?</span><span class="msg out">¡Claro! Tengo libre a las 11:00 o a las 14:30. ¿Cuál prefiere?</span></div>
+        </div>
         <h3>Salones de belleza y spa</h3>
-        <p>Reservas por servicio, confirmación y recordatorios automáticos para que tus clientas lleguen a su cita.</p>
         <span class="more">Asistente para salones →</span>
       </a>
-      <a class="card" href="https://wa.me/593983384520?text=Hola,%20quiero%20hablar%20con%20un%20asesor%20de%20Agendamigo" target="_blank" rel="noopener">
-        <div class="icon" aria-hidden="true">✨</div>
-        <h3>Tu negocio, a tu medida</h3>
-        <p>¿Tienes otro tipo de negocio? Nos adaptamos a tu solicitud, requerimiento o necesidad. Cuéntanos qué necesitas.</p>
-        <span class="more">Cuéntanos tu caso →</span>
-      </a>
     </div>
+    <p class="otro-negocio">¿Tienes otro tipo de negocio? También lo adaptamos. <a href="https://wa.me/593983384520?text=Hola,%20quiero%20hablar%20con%20un%20asesor%20de%20Agendamigo" target="_blank" rel="noopener">Cuéntanos tu caso →</a></p>
   </section>
 
   <section class="promo promo-dark" aria-labelledby="sin-tiempo">
     <div>
       <h2 id="sin-tiempo">¿No tienes tiempo?</h2>
-      <p>Nadie tiene tiempo para contestar WhatsApp todo el día. Tu asistente responde, agenda y recuerda las citas mientras tú atiendes.</p>
+      <p>Tu asistente contesta el WhatsApp mientras tú atiendes.</p>
       <div class="btn-row">
         <a class="btn-primary" href="https://wa.me/593983384520?text=Hola,%20quiero%20hablar%20con%20un%20asesor%20de%20Agendamigo" target="_blank" rel="noopener">Quiero que agende por mí</a>
       </div>
@@ -166,24 +177,12 @@
     <img class="promo-art" src="/assets/reloj-despertador.svg" alt="" width="400" height="420" loading="lazy">
   </section>
 
-  <section class="section" aria-labelledby="como-funciona">
-    <div class="section-head">
-      <h2 id="como-funciona">Cómo agendar citas por WhatsApp con Agendamigo</h2>
-      <p>Tu cliente escribe como siempre. El asistente hace el resto, de día y de noche.</p>
-    </div>
-    <div class="grid steps-grid">
-      <div class="card"><div class="step-num">1</div><h3>Responde al instante</h3><p>Pregunta qué servicio necesita y muestra tus horarios libres, también a las 11 de la noche.</p></div>
-      <div class="card"><div class="step-num">2</div><h3>Agenda la cita</h3><p>La cita queda confirmada en el chat y tú recibes el aviso, sin dejar lo que estás haciendo.</p></div>
-      <div class="card"><div class="step-num">3</div><h3>Recuerda la cita</h3><p>Envía un recordatorio antes de la hora para que menos clientes falten.</p></div>
-    </div>
-  </section>
-
   <section class="promo promo-light" aria-labelledby="tiempo-dinero">
     <img class="promo-art" src="/assets/reloj-arena.svg" alt="" width="300" height="440" loading="lazy">
     <div>
       <p class="kicker">Cada cita perdida es dinero que no entra</p>
       <h2 id="tiempo-dinero">El tiempo es dinero</h2>
-      <p class="math">Si se pierden <strong>3 citas a la semana</strong> y tu servicio promedio es de <strong>$35</strong>, son unos <strong>$420 al mes</strong> que dejan de entrar. Un recordatorio a tiempo recupera buena parte de eso.</p>
+      <p class="math">Si se pierden <strong>3 citas a la semana</strong> y tu servicio promedio es de <strong>$35</strong>, son unos <strong>$420 al mes</strong> que dejan de entrar.</p>
       <div class="btn-row">
         <a class="btn-primary" href="/blog/por-que-pacientes-olvidan-citas/">Cómo reducir las ausencias</a>
       </div>
@@ -200,7 +199,7 @@
       </div>
       <div class="price-details">
         <p><strong>Nosotros lo configuramos por ti.</strong></p>
-        <p>Te dejamos el asistente funcionando en menos de una semana, con tus servicios, horarios y forma de hablar. Sin contratos anuales: cancelas cuando quieras. <a href="/precios/">Ver todos los planes →</a></p>
+        <p>Listo en menos de una semana. Cancelas cuando quieras. <a href="/precios/">Ver todos los planes →</a></p>
       </div>
     </div>
 
@@ -214,7 +213,7 @@
 
     <div class="cta-section">
       <h2>Cuéntanos de tu negocio</h2>
-      <p>Escríbenos por WhatsApp y un asesor te explica cómo funcionaría el asistente en tu negocio. Sin compromiso.</p>
+      <p>Un asesor te explica cómo funcionaría. Sin compromiso.</p>
       <a class="cta-btn" href="https://wa.me/593983384520?text=Hola,%20quiero%20hablar%20con%20un%20asesor%20de%20Agendamigo" target="_blank" rel="noopener">Comunícate con un asesor →</a>
     </div>
   </section>

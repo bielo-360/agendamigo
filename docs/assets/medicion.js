@@ -25,7 +25,7 @@ var GA_ID = 'G-1BTNP926QD';
     if (a.closest('.plan')) return 'plan_' + (a.closest('.plan').querySelector('h3') || {}).textContent;
     if (a.closest('.cta-section')) return 'cierre';
     if (a.closest('.promo')) return 'bloque_promo';
-    if (a.closest('.card')) return 'tarjeta';
+    if (a.closest('.card, .otro-negocio')) return 'tarjeta';
     return 'contenido';
   }
 
