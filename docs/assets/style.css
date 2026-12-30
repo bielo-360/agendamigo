@@ -474,3 +474,6 @@ a.card:hover { transform: translateY(-3px); background: var(--glass-strong); }
   .clips { grid-template-columns: minmax(0, 1fr); max-width: 400px; margin: 0 auto; }
 }
 @media (prefers-reduced-motion: reduce) { .clip-chat .msg { animation: none; } }
+
+/* Listas junto a una foto flotante: la lista entera queda al lado de la foto, sin meterse debajo */
+.list.al-lado { display: flow-root; }
