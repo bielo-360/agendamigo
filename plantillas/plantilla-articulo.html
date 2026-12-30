@@ -67,7 +67,7 @@
 }
 </script>
 </head>
-<!-- Color por negocio: artículos de talleres <body class="tema-talleres">, de salones <body class="tema-salones">; salud y guías, sin clase (azul). -->
+<!-- Color por negocio: talleres <body class="tema-talleres">, salones "tema-salones", veterinarias "tema-veterinarias", canchas "tema-canchas"; salud y guías, sin clase (azul). -->
 <body>
 <nav class="nav" aria-label="Principal">
   <a class="nav-brand" href="/">Agendamigo</a>
@@ -97,7 +97,15 @@
   <p class="intro">Párrafo de introducción con la keyword principal en las primeras 100 palabras.</p>
 
   <h2>Primer H2 con keyword secundaria</h2>
+  <!-- Imagen pequeña a un lado (right o left), SIN pie de foto: lo que la imagen quiera decir va dentro del texto.
+       Las listas que quedan junto a una imagen llevan class="list al-lado" para no meterse debajo de ella. -->
+  <figure class="post-photo right">
+    <img src="/blog/SLUG/imagen.webp" alt="Descripción en español" width="1200" height="800" loading="lazy">
+  </figure>
   <p>Texto…</p>
+  <ul class="list al-lado">
+    <li><strong>Punto:</strong> texto.</li>
+  </ul>
 
   <div class="highlight"><p>Idea clave destacada.</p></div>
 
