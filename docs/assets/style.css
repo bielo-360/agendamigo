@@ -26,6 +26,10 @@
   --accent-rgb: 194, 86, 42; --accent: #C2562A; --accent-strong: #9C411C; --accent-hover: #87370F;
   --accent-soft: #F6DCCF; --accent-light: rgba(194, 86, 42, 0.13); --tag-fg: #9C411C; --fondo: #C08A6C;
 }
+.tema-canchas, .nicho-canchas {
+  --accent-rgb: 47, 138, 78; --accent: #2F8A4E; --accent-strong: #236B3C; --accent-hover: #1C5730;
+  --accent-soft: #D3EBDA; --accent-light: rgba(47, 138, 78, 0.12); --tag-fg: #236B3C; --fondo: #7FAE8C;
+}
 .tema-veterinarias, .nicho-veterinarias {
   --accent-rgb: 19, 128, 127; --accent: #13807F; --accent-strong: #0E6564; --accent-hover: #0B5251;
   --accent-soft: #CDEBEA; --accent-light: rgba(19, 128, 127, 0.12); --tag-fg: #0E6564; --fondo: #6FA6A5;
@@ -364,14 +368,15 @@ a.card:hover { transform: translateY(-3px); background: var(--glass-strong); }
 .plan .btn-primary, .plan .btn-secondary { padding: 0.8rem 1rem; white-space: nowrap; }
 
 /* Fondo teñido con el color del negocio: conserva la luz de la foto y cambia el tono */
-.tema-talleres::before, .tema-salones::before, .tema-veterinarias::before { background-blend-mode: luminosity; }
+.tema-talleres::before, .tema-salones::before, .tema-veterinarias::before, .tema-canchas::before { background-blend-mode: luminosity; }
 .tema-talleres::after { background: linear-gradient(180deg, rgba(255, 246, 240, 0.55) 0%, rgba(255, 240, 230, 0.4) 50%, rgba(92, 58, 42, 0.3) 100%); }
 .tema-salones::after { background: linear-gradient(180deg, rgba(250, 245, 252, 0.55) 0%, rgba(243, 234, 247, 0.4) 50%, rgba(70, 48, 82, 0.3) 100%); }
+.tema-canchas::after { background: linear-gradient(180deg, rgba(242, 250, 244, 0.55) 0%, rgba(230, 244, 234, 0.4) 50%, rgba(30, 70, 45, 0.3) 100%); }
 .tema-veterinarias::after { background: linear-gradient(180deg, rgba(240, 250, 249, 0.55) 0%, rgba(228, 244, 243, 0.4) 50%, rgba(30, 70, 70, 0.3) 100%); }
 .tema-talleres .promo-light { background: linear-gradient(160deg, rgba(255, 246, 214, 0.94), rgba(255, 226, 210, 0.94)); }
 .tema-salones .promo-light { background: linear-gradient(160deg, rgba(255, 246, 214, 0.94), rgba(238, 224, 245, 0.94)); }
 
-.tema-talleres, .tema-salones, .tema-veterinarias { --glass: rgba(255, 255, 255, 0.68); }
+.tema-talleres, .tema-salones, .tema-veterinarias, .tema-canchas { --glass: rgba(255, 255, 255, 0.68); }
 
 /* Tarjetas con el color de su negocio */
 .card[class*="nicho-"] { border-top: 5px solid var(--accent); }
@@ -469,3 +474,6 @@ a.card:hover { transform: translateY(-3px); background: var(--glass-strong); }
   .clips { grid-template-columns: minmax(0, 1fr); max-width: 400px; margin: 0 auto; }
 }
 @media (prefers-reduced-motion: reduce) { .clip-chat .msg { animation: none; } }
+
+/* Listas junto a una foto flotante: la lista entera queda al lado de la foto, sin meterse debajo */
+.list.al-lado { display: flow-root; }
